@@ -12,4 +12,5 @@ Input:
 Output
    simple interest = p*t*r
 ```
-This project was forked and contributed to by dhale-02.
+This project was forked and contributed to one and only by dhale-02.
+ 
